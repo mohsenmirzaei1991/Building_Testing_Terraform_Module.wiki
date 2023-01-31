@@ -223,19 +223,17 @@ Once the code has executed successfully, note in the output that 3 resources hav
 
 7. View all of the resources that Terraform has created and is now tracking in the state file:
 
-`
-terraform state list
 
-`
+`terraform state list`
+
+
 
 The list of resources should include your EC2 instance, which was configured and created by the main Terraform code, and 3 resources with module.vpc in the name, which were configured and created via the module code.
 
 8. Tear down the infrastructure you just created before moving on:
 
-`
-terraform destroy
 
-`
+`terraform destroy`
 
 When prompted, type yes and press Enter.
 
